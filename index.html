@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore INFOTECHIX's digital project portfolio, featuring website development, Android applications, games, and AI & LLM projects.">
+<title>INFOTECHIX | Project Showcase</title>
+<script>
+/* prevent theme flash — light is the default; only switch to dark if user chose it */
+(function(){try{if(localStorage.getItem('theme')==='dark'){document.documentElement.removeAttribute('data-theme');}else{document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();
+</script>
+<link rel="stylesheet" href="infotechix-style-updated.css">
+<link rel="icon" href="assets/infotechix_square_withouttagline.ico" type="image/x-icon">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ================= HEADER ================= -->
+<header class="site-head" id="siteHead">
+  <div class="head-inner">
+    <a class="brand" href="#hero" aria-label="INFOTECHIX — back to top">
+  <img
+    src="assets/infotechix_Horizontal_png.png"
+    alt="INFOTECHIX"
+    class="brand__logo"
+  >
+</a>
+
+    <div class="head-right">
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__link" href="#overview">Overview</a>
+        <a class="nav__link" href="#websites">Websites</a>
+        <a class="nav__link" href="#games">Games</a>
+        <a class="nav__link" href="#ai">AI &amp; LLM</a>
+        <a class="nav__link nav__link--cta" href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme" title="Switch theme">
+        <svg class="theme-toggle__sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2"/>
+          <line x1="12" y1="2.5" x2="12" y2="4.5"/><line x1="12" y1="19.5" x2="12" y2="21.5"/>
+          <line x1="2.5" y1="12" x2="4.5" y2="12"/><line x1="19.5" y1="12" x2="21.5" y2="12"/>
+          <line x1="5.2" y1="5.2" x2="6.6" y2="6.6"/><line x1="17.4" y1="17.4" x2="18.8" y2="18.8"/>
+          <line x1="5.2" y1="18.8" x2="6.6" y2="17.4"/><line x1="17.4" y1="6.6" x2="18.8" y2="5.2"/>
+        </svg>
+        <svg class="theme-toggle__moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8 8 0 0 1 9.5 4 7 7 0 1 0 20 14.5z"/>
+        </svg>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= MOBILE MENU ================= -->
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a class="menu__link" href="#overview"><span>Overview</span><span class="menu__num">01</span></a>
+    <a class="menu__link" href="#websites"><span>Websites</span><span class="menu__num">02</span></a>
+    <a class="menu__link" href="#games"><span>Games</span><span class="menu__num">03</span></a>
+    <a class="menu__link" href="#ai"><span>AI &amp; LLM</span><span class="menu__num">04</span></a>
+    <a class="menu__link" href="#contact"><span>Contact</span><span class="menu__num">05</span></a>
+  </nav>
+  <p class="menu__foot">INFOTECHIX Project Catalogue</p>
+</div>
+
+<main id="main">
+
+  <!-- ================= 00 · HERO ================= -->
+  <section class="hero" id="hero">
+    <div class="hero__inner">
+      <div class="hero__main fx" style="--d:0s">
+        <p class="hero__eyebrow"><span class="mark"></span>INFOTECHIX Project Showcase</p>
+        <h1 class="hero__title">Ideas built into<br><em>digital experiences.</em></h1>
+        <p class="hero__lead">
+          Explore a collection of websites, mobile applications, games, and AI-powered
+          experiments developed through practical implementation.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="#websites">
+            Explore Our Work
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#overview">View Overview</a>
+        </div>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat"><strong>07+</strong><span>Completed Projects</span></div>
+        <div class="hero__stat"><strong>05+</strong><span>Project Categories</span></div>
+        <div class="hero__stat"><strong>100%</strong><span>Practical Implementation</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 01 · OVERVIEW (INDEX) ================= -->
+  <section class="section" id="overview">
+    <div class="container">
+      <div class="s-head rv">
+        <div>
+          <p class="s-kicker"><span class="s-kicker__num">01</span><span class="s-kicker__rule"></span>Overview</p>
+          <h2 class="s-title">A snapshot of completed work</h2>
+        </div>
+        <p class="s-lead">
+            Five categories of practical digital projects, combining real-world client work and self-initiated projects, built to demonstrate technical skills, creativity, and problem-solving.
+
+        </p>
+      </div>
+
+      <div class="index">
+        <a class="index__row rv" href="#websites">
+          <span class="index__num">04</span>
+          <span class="index__name">Website Projects</span>
+          <span class="index__desc">Responsive websites and digital platforms built for educational institutes, businesses, VIP number showcases, and international trade — combining practical functionality with professional design.</span>
+          <span class="t-link t-link--line index__link">View websites
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <a class="index__row rv" href="#games">
+          <span class="index__num">02</span>
+          <span class="index__name">Android Games</span>
+          <span class="index__desc">Android game projects featuring interactive gameplay, engaging arcade experiences, and creative mechanics, designed to deliver smooth and enjoyable mobile experiences.</span>
+          <span class="t-link t-link--line index__link">View games
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <a class="index__row rv" href="#ai">
+          <span class="index__num">01</span>
+          <span class="index__name">AI &amp; LLM Project</span>
+          <span class="index__desc">A compact language model trained from scratch on a curated corpus, demonstrating tokenization, training, and inference.</span>
+          <span class="t-link t-link--line index__link">Explore project
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 02 · WEBSITE PROJECTS ================= -->
+  <section class="section" id="websites">
+    <div class="container">
+      <div class="s-head rv">
+        <div>
+          <p class="s-kicker"><span class="s-kicker__num">02</span><span class="s-kicker__rule"></span>Website Development</p>
+          <h2 class="s-title">Four production websites</h2>
+        </div>
+        <p class="s-lead">
+          A collection of real-world web development projects, from business websites and digital platforms to custom management systems — designed to solve practical business needs.
+
+        </p>
+      </div>
+
+      <div class="works">
+
+        <!-- 01 · Bhakti Institute -->
+        <article class="work rv" data-tone="indigo">
+          <a class="work__thumb" href="https://bhaktiinstitute.in/" target="_blank" rel="noopener" aria-label="View Bhakti Institute live website">
+            <img class="work__shot" src="websites/ss1.png" alt="Bhakti Institute" loading="lazy">
+          </a>
+          <div class="work__meta"><span class="work__idx">01</span><span>Education · Institute Website · Student Management</span></div>
+          <h3 class="work__title">Bhakti Institute</h3>
+          <p class="work__desc">A responsive educational institute website featuring course information, student management, admission details, and an accessible online presence for students and visitors.</p>          
+          <a class="t-link t-link--diag work__link" href="https://bhaktiinstitute.in/" target="_blank" rel="noopener">View Live Website
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </article>
+
+        <!-- 02 · Bhudev Sim Store -->
+        <article class="work rv" data-tone="emerald">
+          <a class="work__thumb" href="https://bhudevsimstore.com/" target="_blank" rel="noopener" aria-label="View Bhudev Sim Store live website">
+            <img class="work__shot" src="websites/ss4.png" alt="Bhudev Sim Store" loading="lazy">
+          </a>
+          <div class="work__meta"><span class="work__idx">02</span><span>Telecom · VIP Numbers · E-commerce</span></div>
+          <h3 class="work__title">Bhudev Sim Store</h3>
+          <p class="work__desc">A premium VIP mobile number showcase website featuring exclusive number listings, pricing details, and an easy enquiry experience to help customers find and purchase their preferred mobile numbers.</p>
+          <a class="t-link t-link--diag work__link" href="https://bhudevsimstore.com/" target="_blank" rel="noopener">View Live Website
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </article>
+
+        <!-- 03 · OM Interior Studio – Construction CRM -->
+        <article class="work rv" data-tone="rose">
+          <a class="work__thumb" href="https://ominteriorstudio.in/crm/" target="_blank" rel="noopener" aria-label="OM Interior Studio – Construction CRM">
+            <img class="work__shot" src="websites/ss3.png" alt="OM Interior Studio – Construction CRM" loading="lazy">
+          </a>
+          <div class="work__meta"><span class="work__idx">03</span><span>CRM · Construction Management · Business Software</span></div>
+          <h3 class="work__title">OM Interior Studio – Construction CRM</h3>
+          <p class="work__desc">A custom construction management CRM designed to streamline project tracking, client management, quotations, work progress, and business operations for OM Interior Studio.</p>
+          <a class="t-link t-link--diag work__link" href="https://ominteriorstudio.in/crm/" target="_blank" rel="noopener">View Live Website
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </article>
+
+        <!-- 04 · Bhoomi Trade Line -->
+        <article class="work rv" data-tone="amber">
+          <a class="work__thumb" href="https://bhoomitradeline.com/" target="_blank" rel="noopener" aria-label="View Bhoomi Trade Line live website">
+            <img class="work__shot" src="websites/ss2.png" alt="Bhoomi Trade Line" loading="lazy">
+          </a>
+          <div class="work__meta"><span class="work__idx">04</span><span>Business · Export & Import · Corporate Website</span></div>
+          <h3 class="work__title">Bhoomi Trade Line</h3>
+          <p class="work__desc">A professional corporate website showcasing Bhoomi Trade Line's export business, product offerings, company profile, and international trade services, helping build credibility and connect with potential global buyers.</p>
+          <a class="t-link t-link--diag work__link" href="https://bhoomitradeline.com/" target="_blank" rel="noopener">View Live Website
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03 · ANDROID GAMES ================= -->
+  <section class="section" id="games">
+    <div class="container">
+      <div class="s-head rv">
+        <div>
+          <p class="s-kicker"><span class="s-kicker__num">03</span><span class="s-kicker__rule"></span>Android Game Development</p>
+          <h2 class="s-title">Two native Android games</h2>
+        </div>
+        <p class="s-lead">
+          A collection of Android game projects, including BeatDrops: Rhythm Rush and Earth, featuring interactive gameplay, creative concepts, and engaging mobile experiences.
+        </p>
+      </div>
+
+      <div class="games">
+
+        <!-- 05 · BeatDrops: Rhythm Rush -->
+        <article class="game rv">
+          <div class="game__cover">
+            <img class="game__art" src="beat-drops/beat-drops.png" alt="BeatDrops: Rhythm Rush" loading="lazy">
+          </div>
+          <div class="game__meta"><span class="game__idx">05</span><span>Arcade · Physics · Native</span></div>
+          <h3 class="game__title">BeatDrops: Rhythm Rush</h3>
+          <p class="work__desc">
+            A fast-paced, Piano Tiles-inspired arcade game where players tap falling water drops while avoiding dangerous bombs. Missing a drop or tapping a bomb ends the game, challenging players to test their reflexes, timing, and accuracy.
+          </p>
+          <div class="game__shots">
+            <button class="shot" data-lightbox aria-label="Enlarge BeatDrops: Rhythm Rush screenshot 1"><img class="shot__art" src="beat-drops/ss1.jpeg" alt="BeatDrops: Rhythm Rush gameplay screenshot 1" loading="lazy"></button>
+            <button class="shot" data-lightbox aria-label="Enlarge BeatDrops: Rhythm Rush screenshot 2"><img class="shot__art" src="beat-drops/ss2.jpeg" alt="BeatDrops: Rhythm Rush gameplay screenshot 2" loading="lazy"></button>
+            <button class="shot" data-lightbox aria-label="Enlarge BeatDrops: Rhythm Rush screenshot 3"><img class="shot__art" src="beat-drops/ss3.jpeg" alt="BeatDrops: Rhythm Rush gameplay screenshot 3" loading="lazy"></button>
+          </div>
+          <!-- <a class="t-link t-link--line game__link" href="#" target="_blank" rel="noopener">View Game
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a> -->
+        </article>
+
+        <!-- 06 · Earth -->
+        <article class="game rv">
+          <div class="game__cover">
+            <img class="game__art" src="earth/earth.png" alt="Earth" loading="lazy">
+          </div>
+          <div class="game__meta"><span class="game__idx">06</span><span>Puzzle · Match & Connect · Casual</span></div>
+          <h3 class="game__title">Earth</h3>
+<p class="work__desc">
+An engaging nature-themed puzzle adventure where players match groups of colorful elements to clear puzzles, create combinations, and progress through exciting levels. Explore diverse environments, from lush green landscapes to frozen icy worlds, across 20–30 challenging levels filled with colorful visuals and fun puzzles.
+</p>          
+            <div class="game__shots">
+            <button class="shot" data-lightbox aria-label="Earth screenshot 1"><img class="shot__art" src="earth/ss1.jpeg" alt="Earth gameplay screenshot 1 showing the puzzle grid" loading="lazy"></button>
+            <button class="shot" data-lightbox aria-label="Earth screenshot 2"><img class="shot__art" src="earth/ss4.jpeg" alt="Earth gameplay screenshot 2 showing levels" loading="lazy"></button>
+            <button class="shot" data-lightbox aria-label="Earth screenshot 3"><img class="shot__art" src="earth/ss3.jpeg" alt="Earth gameplay screenshot 3" loading="lazy"></button>
+          </div>
+          <!-- <a class="t-link t-link--line game__link" href="#" target="_blank" rel="noopener">View Game
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a> -->
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 04 · AI & LLM ================= -->
+  <section class="section" id="ai">
+    <div class="container">
+      <div class="s-head rv">
+        <div>
+          <p class="s-kicker"><span class="s-kicker__num">04</span><span class="s-kicker__rule"></span>AI &amp; LLM Development</p>
+          <h2 class="s-title">A language model, built from scratch</h2>
+        </div>
+        <p class="s-lead">
+Exploring the complete LLM development lifecycle — from custom tokenization and transformer architecture to pretraining, fine-tuning and autonomous tool calling        </p>
+      </div>
+
+      <article class="ai-panel rv">
+        
+<div class="ai-view">
+  <div class="ai-gallery">
+  <img class="ai__shot" src="llm/ss1.jpeg"
+       alt="Bee-80M inference playground" loading="lazy">
+
+  <img class="ai__shot" src="llm/ss2.jpeg"
+       alt="Bee-80M model architecture" loading="lazy">
+
+  <img class="ai__shot" src="llm/ss3.jpeg"
+       alt="Bee-80M training and evaluation" loading="lazy">
+</div>
+</div>
+
+<div class="ai-info">
+  <p class="ai-tags"><b>07</b>Transformer · TensorFlow + PyTorch · From Scratch</p>
+
+  <h3 class="ai-title">Bee-80M</h3>
+
+  <p class="ai-desc">
+    An 80.7M-parameter language model built from scratch, covering
+    tokenization, pretraining, chat fine-tuning, tool calling and
+    interactive inference.
+  </p>
+
+  <ol class="feat">
+    <li>
+      <span class="feat__num">01</span>
+      <div>
+        <strong>Custom BPE tokenizer</strong>
+        <span>SentencePiece tokenizer trained on 2.2 GB of text, with a 32k vocabulary and byte fallback.</span>
+      </div>
+    </li>
+
+    <li>
+      <span class="feat__num">02</span>
+      <div>
+        <strong>Transformer architecture</strong>
+        <span>14-layer decoder with 80.7M parameters, GQA, RoPE, RMSNorm and SwiGLU.</span>
+      </div>
+    </li>
+
+    <li>
+      <span class="feat__num">03</span>
+      <div>
+        <strong>Training &amp; evaluation</strong>
+        <span>1.27B pretrained tokens, custom training loop, validation tracking and two-stage chat fine-tuning.</span>
+      </div>
+    </li>
+
+    <li>
+      <span class="feat__num">04</span>
+      <div>
+        <strong>Interactive playground</strong>
+        <span>Browser-based chat with streaming, KV-cache, generation controls and integrated tool calling.</span>
+      </div>
+    </li>
+  </ol>
+
+  <!-- <a class="btn btn--solid" href="#" target="_blank" rel="noopener">
+    Explore Project
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+
+  <p class="ai-note">Live demo may require access credentials.</p> -->
+</div>
+
+
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= 05 · CLOSING ================= -->
+  <section class="section closing" id="contact">
+    <div class="container">
+      <div class="closing__wrap rv">
+        <p class="closing__eyebrow"><span class="mark"></span>Get in Touch</p>
+        <h2 class="closing__title">Have a Project in Mind?</h2>
+        <p class="closing__lead">
+          Explore what's possible through practical technology and digital development.
+        </p>
+        <a class="btn btn--solid btn--lg"
+          href="mailto:infotechixbusiness@gmail.com?subject=Business%20Enquiry%20-%20INFOTECHIX&body=Hello%20INFOTECHIX%20Team,%0D%0A%0D%0AI%20would%20like%20to%20discuss%20a%20potential%20project%20or%20collaboration%20with%20your%20team.%0D%0A%0D%0APlease%20find%20my%20details%20below:%0D%0A%0D%0AName:%0D%0ACompany/Organization:%0D%0AContact%20Number:%0D%0AEnquiry%20Details:%0D%0A%0D%0ARegards,%0D%0A">
+          Start a Conversation
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <p class="closing__note">Contact details configurable later — replace the link above with your preferred channel.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+  <a href="#hero" aria-label="INFOTECHIX — back to top">
+    <img
+      src="assets/infotechix_Horizontal_png.png"
+      alt="INFOTECHIX"
+      class="foot-brand__logo"
+      loading="lazy"
+    >
+  </a>
+</div>
+    <p class="foot-meta">A curated catalogue of completed digital work.</p>
+    <p class="foot-copy">
+      © <span id="year"></span> INFOTECHIX. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged screenshot" aria-hidden="true">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Close">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  </button>
+  <div class="lightbox__content" id="lightboxContent"></div>
+</div>
+<script src='script.js'>
+
+</script>
+</body>
+</html>
